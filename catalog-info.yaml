@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sales
+  description: "Microservicio sales — generado via Backstage Golden Path"
+  annotations:
+    github.com/project-slug: group:default/paez49/sales
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - nodejs
+    - microservicio
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/paez49
+  system: plataforma-uniandes
